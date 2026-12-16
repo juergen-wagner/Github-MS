@@ -1,0 +1,21 @@
+# Terraform Provider und lokale Dateien
+.terraform/
+
+# Terraform State
+*.tfstate
+*.tfstate.*
+
+# Terraform Variablen mit sensiblen Daten
+*.tfvars
+*.tfvars.json
+
+# Terraform Plan Dateien
+*.tfplan
+
+# Crash Logs
+crash.log
+crash.*.log
+
+# Lokale Terraform Konfiguration
+.terraformrc
+terraform.rc
