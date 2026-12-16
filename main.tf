@@ -9,7 +9,7 @@ terraform {
 }
 
 
-resource "azurerm_resource_group" "contoso_rg" {
-  name     = "contoso_rg"
+resource "azurerm_resource_group" "test_rg" {
+  name     = "test_rg"
   location = "UK South"
 }
