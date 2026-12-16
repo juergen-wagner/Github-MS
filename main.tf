@@ -9,7 +9,7 @@ terraform {
 }
 
 
-resource "azurerm_resource_group" "testgroup_rg" {
+resource "azurerm_resource_group" "testgroup1_rg" {
   name     = "testgroup_rg"
   location = "UK South"
 }
